@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.7.34003.232
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DynamicObjectsWPF", "DynamicObjectsWPF\DynamicObjectsWPF.csproj", "{619CD71D-BDFF-4F35-8A8E-310B14C2528E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{619CD71D-BDFF-4F35-8A8E-310B14C2528E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{619CD71D-BDFF-4F35-8A8E-310B14C2528E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{619CD71D-BDFF-4F35-8A8E-310B14C2528E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{619CD71D-BDFF-4F35-8A8E-310B14C2528E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {DE25AA96-1990-47AB-918B-C41025C5BD81}
+	EndGlobalSection
+EndGlobal
